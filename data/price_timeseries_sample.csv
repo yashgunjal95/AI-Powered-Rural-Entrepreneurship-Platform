@@ -1,0 +1,49 @@
+date,product,category,price_per_kg,demand_units,season,location,weather_condition
+2024-01-15,Tomato,Vegetable,25,450,Winter,Rural Maharashtra,Clear
+2024-01-22,Tomato,Vegetable,28,420,Winter,Rural Maharashtra,Clear
+2024-01-29,Tomato,Vegetable,32,380,Winter,Rural Maharashtra,Cloudy
+2024-02-05,Tomato,Vegetable,30,400,Winter,Rural Maharashtra,Clear
+2024-02-12,Tomato,Vegetable,35,350,Winter,Rural Maharashtra,Rain
+2024-02-19,Tomato,Vegetable,40,320,Winter,Rural Maharashtra,Rain
+2024-02-26,Tomato,Vegetable,38,340,Spring,Rural Maharashtra,Clear
+2024-03-04,Tomato,Vegetable,35,370,Spring,Rural Maharashtra,Clear
+2024-03-11,Tomato,Vegetable,30,410,Spring,Rural Maharashtra,Clear
+2024-03-18,Tomato,Vegetable,28,440,Spring,Rural Maharashtra,Cloudy
+2024-03-25,Tomato,Vegetable,25,460,Spring,Rural Maharashtra,Clear
+2024-04-01,Tomato,Vegetable,22,480,Spring,Rural Maharashtra,Clear
+2024-04-08,Tomato,Vegetable,20,500,Summer,Rural Maharashtra,Hot
+2024-04-15,Tomato,Vegetable,18,520,Summer,Rural Maharashtra,Hot
+2024-04-22,Tomato,Vegetable,15,550,Summer,Rural Maharashtra,Hot
+2024-04-29,Tomato,Vegetable,20,510,Summer,Rural Maharashtra,Rain
+2024-05-06,Tomato,Vegetable,25,470,Summer,Rural Maharashtra,Rain
+2024-05-13,Tomato,Vegetable,30,430,Summer,Rural Maharashtra,Rain
+2024-05-20,Tomato,Vegetable,35,390,Summer,Rural Maharashtra,Monsoon
+2024-05-27,Tomato,Vegetable,40,350,Summer,Rural Maharashtra,Monsoon
+2024-06-03,Tomato,Vegetable,45,310,Monsoon,Rural Maharashtra,Heavy Rain
+2024-06-10,Tomato,Vegetato,50,280,Monsoon,Rural Maharashtra,Heavy Rain
+2024-06-17,Tomato,Vegetable,55,250,Monsoon,Rural Maharashtra,Heavy Rain
+2024-06-24,Tomato,Vegetable,48,290,Monsoon,Rural Maharashtra,Rain
+2024-01-15,Milk,Dairy,45,800,Winter,Rural Punjab,Clear
+2024-01-22,Milk,Dairy,45,820,Winter,Rural Punjab,Cold
+2024-01-29,Milk,Dairy,46,810,Winter,Rural Punjab,Cold
+2024-02-05,Milk,Dairy,46,830,Winter,Rural Punjab,Clear
+2024-02-12,Milk,Dairy,47,840,Winter,Rural Punjab,Clear
+2024-02-19,Milk,Dairy,47,850,Winter,Rural Punjab,Clear
+2024-02-26,Milk,Dairy,48,860,Spring,Rural Punjab,Clear
+2024-03-04,Milk,Dairy,48,870,Spring,Rural Punjab,Clear
+2024-03-11,Milk,Dairy,49,880,Spring,Rural Punjab,Warm
+2024-03-18,Milk,Dairy,49,890,Spring,Rural Punjab,Warm
+2024-03-25,Milk,Dairy,50,900,Spring,Rural Punjab,Warm
+2024-04-01,Milk,Dairy,50,920,Spring,Rural Punjab,Hot
+2024-04-08,Milk,Dairy,51,910,Summer,Rural Punjab,Hot
+2024-04-15,Milk,Dairy,52,900,Summer,Rural Punjab,Very Hot
+2024-04-22,Milk,Dairy,53,880,Summer,Rural Punjab,Very Hot
+2024-04-29,Milk,Dairy,54,860,Summer,Rural Punjab,Very Hot
+2024-05-06,Milk,Dairy,55,840,Summer,Rural Punjab,Extreme Heat
+2024-05-13,Milk,Dairy,56,820,Summer,Rural Punjab,Extreme Heat
+2024-05-20,Milk,Dairy,57,800,Summer,Rural Punjab,Extreme Heat
+2024-05-27,Milk,Dairy,56,810,Summer,Rural Punjab,Hot
+2024-06-03,Milk,Dairy,55,830,Monsoon,Rural Punjab,Rain
+2024-06-10,Milk,Dairy,54,850,Monsoon,Rural Punjab,Rain
+2024-06-17,Milk,Dairy,53,870,Monsoon,Rural Punjab,Moderate
+2024-06-24,Milk,Dairy,52,890,Monsoon,Rural Punjab,Clear

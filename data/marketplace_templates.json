@@ -1,0 +1,86 @@
+[
+  {
+    "id": "MARKETPLACE-001",
+    "platform": "ONDC",
+    "category": "Food & Beverages",
+    "template_name": "Rural Food Product Listing",
+    "required_fields": ["product_name", "description", "price", "quantity", "unit", "images", "certifications"],
+    "sample_data": {
+      "product_name": "Organic Honey - 500g",
+      "description": "Pure, raw honey from wild forest bees. No additives or preservatives.",
+      "price": 350,
+      "quantity": 100,
+      "unit": "bottle",
+      "images": ["honey_front.jpg", "honey_label.jpg"],
+      "certifications": ["FSSAI", "Organic India"]
+    },
+    "integration_guide": "Register on ONDC network via approved seller apps like Mystore, Pincode"
+  },
+  {
+    "id": "MARKETPLACE-002",
+    "platform": "Amazon Karigar",
+    "category": "Handicrafts",
+    "template_name": "Artisan Product Template",
+    "required_fields": ["title", "brand_name", "category", "price", "images", "description", "materials", "dimensions"],
+    "sample_data": {
+      "title": "Handwoven Cotton Dhurrie Rug",
+      "brand_name": "Village Artisans Collective",
+      "category": "Home Decor",
+      "price": 1500,
+      "images": ["rug_main.jpg", "rug_detail.jpg", "rug_usage.jpg"],
+      "description": "Traditional handwoven dhurrie made by rural artisans using 100% cotton",
+      "materials": "Cotton",
+      "dimensions": "3x5 feet"
+    },
+    "integration_guide": "Apply through Amazon Karigar program, requires GST and artisan documentation"
+  },
+  {
+    "id": "MARKETPLACE-003",
+    "platform": "GeM Portal",
+    "category": "Government Procurement",
+    "template_name": "Supplier Registration",
+    "required_fields": ["business_name", "pan", "gst", "category", "product_catalog", "bank_details", "udyam"],
+    "sample_data": {
+      "business_name": "Green Fields Organic Farm",
+      "pan": "ABCDE1234F",
+      "gst": "27ABCDE1234F1Z5",
+      "category": "Agricultural Products",
+      "product_catalog": "Organic vegetables, pulses, grains",
+      "bank_details": "Account verified",
+      "udyam": "UDYAM-XX-00-0000000"
+    },
+    "integration_guide": "Register on GeM portal with Aadhaar, business documents, and product specifications"
+  },
+  {
+    "id": "MARKETPLACE-004",
+    "platform": "WhatsApp Business",
+    "category": "Direct Selling",
+    "template_name": "Product Catalog Setup",
+    "required_fields": ["product_list", "pricing", "images", "business_profile", "payment_methods"],
+    "sample_data": {
+      "product_list": ["Fresh Vegetables", "Dairy Products", "Organic Eggs"],
+      "pricing": "Dynamic based on season",
+      "images": "Product photos in catalog",
+      "business_profile": "Local farm delivering fresh produce",
+      "payment_methods": ["UPI", "Cash on Delivery"]
+    },
+    "integration_guide": "Download WhatsApp Business app, set up catalog, enable payments via WhatsApp Pay"
+  },
+  {
+    "id": "MARKETPLACE-005",
+    "platform": "Meesho",
+    "category": "Fashion & Lifestyle",
+    "template_name": "Reseller Friendly Listing",
+    "required_fields": ["product_name", "category", "images", "price_range", "sizes", "colors", "description"],
+    "sample_data": {
+      "product_name": "Handblock Printed Cotton Saree",
+      "category": "Women's Ethnic Wear",
+      "images": ["saree1.jpg", "saree2.jpg", "saree3.jpg"],
+      "price_range": "800-1200",
+      "sizes": ["Free Size"],
+      "colors": ["Red", "Blue", "Green"],
+      "description": "Traditional handblock printed saree, perfect for festivals"
+    },
+    "integration_guide": "Register as Meesho supplier, zero commission for first 3 months, upload products via app"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "MENTOR-001",
+    "name": "Rajesh Kumar",
+    "expertise": ["agriculture", "organic farming", "cooperative management"],
+    "language": ["Hindi", "English"],
+    "location": "Punjab",
+    "experience_years": 15,
+    "success_stories": "Helped 50+ farmers transition to organic farming, Founded 3 farmer producer organizations",
+    "availability": "weekends",
+    "contact_preference": "phone",
+    "mentorship_areas": ["business planning", "market linkages", "government schemes"],
+    "target_entrepreneurs": ["farmers", "agri-business", "rural cooperatives"]
+  },
+  {
+    "id": "MENTOR-002",
+    "name": "Priya Sharma",
+    "expertise": ["women entrepreneurship", "handicrafts", "e-commerce"],
+    "language": ["English", "Marathi", "Hindi"],
+    "location": "Maharashtra",
+    "experience_years": 10,
+    "success_stories": "Mentored 100+ women entrepreneurs, Helped artisans increase income by 300%",
+    "availability": "flexible",
+    "contact_preference": "video call",
+    "mentorship_areas": ["digital marketing", "product design", "pricing strategy"],
+    "target_entrepreneurs": ["women", "artisans", "handicraft businesses"]
+  },
+  {
+    "id": "MENTOR-003",
+    "name": "Abdul Rahman",
+    "expertise": ["dairy farming", "livestock management", "financial planning"],
+    "language": ["Tamil", "English"],
+    "location": "Tamil Nadu",
+    "experience_years": 12,
+    "success_stories": "Established 5 dairy cooperatives, Trained 200+ farmers in modern dairy practices",
+    "availability": "weekdays",
+    "contact_preference": "phone",
+    "mentorship_areas": ["livestock health", "milk production", "value addition"],
+    "target_entrepreneurs": ["dairy farmers", "livestock rearers", "rural youth"]
+  },
+  {
+    "id": "MENTOR-004",
+    "name": "Lakshmi Devi",
+    "expertise": ["food processing", "rural technology", "SHG management"],
+    "language": ["Telugu", "English"],
+    "location": "Andhra Pradesh",
+    "experience_years": 18,
+    "success_stories": "Built 10 food processing units, Empowered 500+ SHG members",
+    "availability": "weekends",
+    "contact_preference": "video call",
+    "mentorship_areas": ["quality control", "packaging", "licensing"],
+    "target_entrepreneurs": ["women SHGs", "food processors", "rural manufacturers"]
+  },
+  {
+    "id": "MENTOR-005",
+    "name": "Vikram Singh",
+    "expertise": ["rural retail", "supply chain", "technology adoption"],
+    "language": ["Hindi", "Punjabi", "English"],
+    "location": "Haryana",
+    "experience_years": 8,
+    "success_stories": "Launched 20+ rural retail stores, Digitized 50+ small businesses",
+    "availability": "flexible",
+    "contact_preference": "phone",
+    "mentorship_areas": ["inventory management", "vendor relations", "digital payments"],
+    "target_entrepreneurs": ["retail startups", "service providers", "tech-savvy youth"]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "PMEGP-001",
+    "title": "Prime Minister's Employment Generation Programme",
+    "target_audience": "Rural entrepreneurs, artisans, small manufacturers",
+    "min_budget": 100000,
+    "max_budget": 2500000,
+    "description": "PMEGP provides financial assistance for setting up new micro-enterprises in rural and urban areas. Covers manufacturing, service, and trading sectors with subsidy up to 35% for general category and 25% for others.",
+    "link": "https://www.kvic.gov.in/pmegp"
+  },
+  {
+    "id": "MUDRA-002",
+    "title": "Pradhan Mantri Mudra Yojana",
+    "target_audience": "Small business owners, women entrepreneurs, scheduled castes",
+    "min_budget": 50000,
+    "max_budget": 1000000,
+    "description": "Provides loans under three categories: Shishu (up to 50k), Kishore (50k-5L), Tarun (5L-10L). No collateral required. Suitable for non-farm income generating activities.",
+    "link": "https://www.mudra.org.in"
+  },
+  {
+    "id": "STAND-UP-003",
+    "title": "Stand-Up India Scheme",
+    "target_audience": "SC/ST entrepreneurs, women entrepreneurs",
+    "min_budget": 1000000,
+    "max_budget": 10000000,
+    "description": "Facilitates bank loans between 10 lakh and 1 crore for greenfield enterprises in manufacturing, services or trading sector. Special focus on women and SC/ST communities.",
+    "link": "https://www.standupmitra.in"
+  },
+  {
+    "id": "NABARD-004",
+    "title": "NABARD Rural Innovation Fund",
+    "target_audience": "Agricultural entrepreneurs, farmer producer organizations",
+    "min_budget": 200000,
+    "max_budget": 5000000,
+    "description": "Supports innovative agri-business ventures, food processing units, and rural technology startups. Provides both financial and technical assistance for sustainable rural enterprises.",
+    "link": "https://www.nabard.org"
+  },
+  {
+    "id": "NRLM-005",
+    "title": "National Rural Livelihood Mission",
+    "target_audience": "Self-help groups, rural women collectives",
+    "min_budget": 50000,
+    "max_budget": 500000,
+    "description": "Promotes self-employment and organization of rural poor through SHGs. Offers interest subvention and credit support for livelihood activities including dairy, goat rearing, and handicrafts.",
+    "link": "https://nrlm.gov.in"
+  },
+  {
+    "id": "MSME-006",
+    "title": "Credit Linked Capital Subsidy Scheme",
+    "target_audience": "Micro and small enterprises, technology upgraders",
+    "min_budget": 500000,
+    "max_budget": 10000000,
+    "description": "Provides 15% capital subsidy for technology upgradation in MSMEs. Covers purchase of plant and machinery with approved technologies to enhance productivity and competitiveness.",
+    "link": "https://msme.gov.in"
+  }
+]
